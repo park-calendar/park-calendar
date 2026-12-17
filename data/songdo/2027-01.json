@@ -1,4 +1,36 @@
 {
   "month": "2027-01",
-  "events": []
+  "events": [
+    {
+      "title": "2026 조용필 & 위대한탄생 콘서트 인천",
+      "short": "조용필 콘서트",
+      "category": "nearby",
+      "start": "2027-01-09",
+      "time": "18:00 (약 130분)",
+      "place": "송도컨벤시아 전시장 2~4홀 (센트럴파크 인접)",
+      "summary": "조용필 전국투어 인천 공연입니다. 공원 밖이지만 전시장 3개 홀을 쓰는 대형 공연이라 공연 전후 센트럴파크 인근 주차·교통이 혼잡할 수 있습니다.",
+      "details": [
+        "8세 이상 관람가",
+        "VIP석 176,000원 / R석 165,000원 / S석 143,000원 / A석 110,000원",
+        "예매: 예스24 티켓"
+      ],
+      "fee": "유료",
+      "status": "confirmed",
+      "sources": [
+        {
+          "label": "톱스타뉴스 2026-09-22",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16206513"
+        },
+        {
+          "label": "예스24 티켓",
+          "url": "https://ticket.yes24.com/Perf/60215"
+        },
+        {
+          "label": "송도라이프 행사 일정 (사용 홀)",
+          "url": "https://songdo.life/events"
+        }
+      ],
+      "id": "2027-01-09-2026-조용필-위대한탄생-콘서트-인천"
+    }
+  ]
 }
